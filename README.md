@@ -1,2 +1,4 @@
 # CDB
 Guia de Investimentos em CDB
+As informações detalhadas descrevem o funcionamento do Fundo Garantidor de Créditos (FGC), um mecanismo de proteção essencial para o sistema financeiro nacional. O texto destaca que o órgão assegura produtos específicos, como contas correntes, poupança e CDBs, enquanto exclui ativos como o Tesouro Direto e debêntures. Cada investidor possui uma cobertura de até R$ 250 mil por instituição financeira, respeitando um teto acumulado de R$ 1 milhão a cada quatro anos. O regulamento também contempla regras para contas conjuntas e estende o benefício a investidores estrangeiros. Por fim, o guia serve como orientação tanto para o público geral quanto para equipes de atendimento de corretoras e bancos.
+https://notebook.google.com/notebook/540d27f7-5e63-41f8-baa9-e421b9cd5614/preview
